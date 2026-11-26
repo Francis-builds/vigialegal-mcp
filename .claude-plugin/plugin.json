@@ -1,7 +1,7 @@
 {
   "name": "vigialegal",
   "description": "Revise proveedores en México desde su agente: SAT 69-B, art. 69 y padrón REPSE de la STPS.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Vigía Legal",
     "url": "https://www.vigialegal.mx"
@@ -18,5 +18,14 @@
     "mexico",
     "compliance"
   ],
-  "privacyPolicyUrl": "https://www.vigialegal.mx/privacidad"
+  "privacyPolicyUrl": "https://www.vigialegal.mx/privacidad",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Llave de Vigía Legal",
+      "description": "Su llave del MCP de Vigía Legal. Es gratuita, con 100 créditos, y llega por correo desde https://www.vigialegal.mx/mcp",
+      "sensitive": true,
+      "required": true
+    }
+  }
 }

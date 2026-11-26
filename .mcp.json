@@ -3,7 +3,9 @@
     "vigia": {
       "type": "http",
       "url": "https://www.vigialegal.mx/mcp",
-      "headers": { "Authorization": "Bearer ${VIGIA_MCP_LLAVE}" }
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
     }
   }
 }

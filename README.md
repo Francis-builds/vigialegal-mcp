@@ -20,10 +20,9 @@ Revise proveedores en México desde su agente (Claude, Cursor, Codex, VS Code): 
 
 ## Conectar
 
-**Claude Code**, como plugin (trae el MCP y la skill `revisar-proveedores`):
+**Claude Code**, como plugin (trae el MCP y la skill `revisar-proveedores`; al instalarlo, Claude Code le pide la llave):
 
 ```bash
-export VIGIA_MCP_LLAVE=su_llave
 claude plugin marketplace add Francis-builds/vigialegal-mcp
 claude plugin install vigialegal@vigialegal
 ```

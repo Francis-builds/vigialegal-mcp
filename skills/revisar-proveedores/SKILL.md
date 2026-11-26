@@ -5,7 +5,7 @@ description: Revisa proveedores mexicanos por RFC contra fuentes públicas (list
 
 # Revisar proveedores con Vigía Legal
 
-Requiere el MCP `vigia` conectado con una llave (variable `VIGIA_MCP_LLAVE`). La llave es gratuita, con 100 créditos, en https://www.vigialegal.mx/mcp
+Requiere el MCP `vigia` conectado con una llave (el plugin la pide al instalarse). La llave es gratuita, con 100 créditos, en https://www.vigialegal.mx/mcp
 
 ## Tools
 - `consultar_rfc`: un RFC. 1 crédito.
