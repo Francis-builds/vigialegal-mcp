@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "mx.vigialegal/mcp",
+  "title": "Vigía Legal",
+  "description": "Consulta de proveedores en México: SAT 69-B, art. 69 y padrón REPSE de la STPS, desde su agente.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.vigialegal.mx/mcp",
+  "repository": {
+    "url": "https://github.com/Francis-builds/vigialegal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.vigialegal.mx/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <llave>. Llave gratuita con 100 créditos en https://www.vigialegal.mx/mcp",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

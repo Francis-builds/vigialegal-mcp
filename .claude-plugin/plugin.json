@@ -1,0 +1,22 @@
+{
+  "name": "vigialegal",
+  "description": "Revise proveedores en México desde su agente: SAT 69-B, art. 69 y padrón REPSE de la STPS.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vigía Legal",
+    "url": "https://www.vigialegal.mx"
+  },
+  "homepage": "https://www.vigialegal.mx/mcp",
+  "repository": "https://github.com/Francis-builds/vigialegal-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "repse",
+    "sat",
+    "69-b",
+    "proveedores",
+    "mexico",
+    "compliance"
+  ],
+  "privacyPolicyUrl": "https://www.vigialegal.mx/privacidad"
+}

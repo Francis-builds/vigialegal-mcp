@@ -1,0 +1,11 @@
+{
+  "name": "vigialegal",
+  "owner": { "name": "Vigía Legal", "url": "https://www.vigialegal.mx" },
+  "plugins": [
+    {
+      "name": "vigialegal",
+      "source": "./",
+      "description": "MCP de Vigía Legal y la skill para revisar proveedores (SAT 69-B, art. 69, REPSE)."
+    }
+  ]
+}
