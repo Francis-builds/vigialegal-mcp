@@ -27,5 +27,8 @@
       "sensitive": true,
       "required": true
     }
-  }
+  },
+  "displayName": "Vigía Legal",
+  "documentationUrl": "https://www.vigialegal.mx/mcp",
+  "supportUrl": "https://www.vigialegal.mx/contacto"
 }
