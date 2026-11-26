@@ -30,5 +30,6 @@
   },
   "displayName": "Vigía Legal",
   "documentationUrl": "https://www.vigialegal.mx/mcp",
-  "supportUrl": "https://www.vigialegal.mx/contacto"
+  "supportUrl": "https://www.vigialegal.mx/contacto",
+  "termsOfServiceUrl": "https://www.vigialegal.mx/terminos"
 }
