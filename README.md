@@ -1,6 +1,6 @@
 # MCP de Vigía Legal
 
-Revise proveedores en México desde su agente (Claude, Cursor, Codex, VS Code): estado de un RFC en la **lista 69-B** y los **listados del art. 69** del SAT, y en el **padrón REPSE** de la STPS. También valida el estado de un **CFDI** en el servicio público de verificación del SAT.
+Revise proveedores en México desde su agente (Claude, Cursor, Codex, VS Code): estado de un RFC en la **lista 69-B** y los **listados del art. 69** del SAT, y en el **padrón REPSE** de la STPS. También consulta el estado de un **CFDI** en el servicio público de verificación del SAT.
 
 - **Servidor:** `https://www.vigialegal.mx/mcp` (HTTP, sin sesión)
 - **Llave:** gratuita, con 100 créditos, en **https://www.vigialegal.mx/mcp**. Llega por correo.
@@ -20,7 +20,7 @@ Revise proveedores en México desde su agente (Claude, Cursor, Codex, VS Code): 
 | `buscar_recursos` | Búsqueda en las guías de Vigía Legal | Sin costo |
 | `leer_recurso` | Texto completo de una guía | Sin costo |
 
-Si el SAT no responde, o el XML o los datos no se pueden leer, el CFDI no se consulta ni se cobra. No guardamos el XML, el UUID ni los RFC. Con XML, la respuesta también trae reglas de estructura.
+Si el SAT no responde, o el XML o los datos no se pueden leer, el CFDI no se consulta ni se cobra. No guardamos el XML, el UUID ni los RFC. Con XML, la respuesta también trae reglas CFDI 4.0 de estructura, catálogos e impuestos.
 
 ## Conectar
 
